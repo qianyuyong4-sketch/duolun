@@ -1,35 +1,29 @@
-# 2026-12
+# Noah 知识库 · 2026年12月
 
-## [2026-12-01] 商业情报速报
-
-> 过滤：已加载 exclude_list.md（asdevelop、FloorWorld、Wood Floors Middle East、Bostik/Gerflor/Vinifloor、Indus、非营利/农业类）。本日所有条目均未命中排除规则。
+## [2026-12-02] 商业情报速报
 
 ### 🔥 高价值线索（可直接跟进）
 | # | 类别 | 公司/项目名 | 链接 | 关键信息 | 行动建议 |
 |---|------|-------------|------|----------|----------|
-| 1 | 基建招标 | Diriyah Square 酒店群（MAN & MAG JV / Urbacon Saudi） | https://gulfconstructiononline.com/Article/488916/diriyah-inks-%24720m-luxury-hotels-residences-deals | SAR27.3亿（$720m）签6座奢华酒店+3住宅，合同含 **fit-out、外立面、MEP**，两个 JV 总包方均已确定 | 直接对接 MAN Enterprise Al Saudia、Urbacon Saudi 采购部，推多层实木拼花用于酒店公区/客房 |
-| 2 | 基建招标 | Waldorf Astoria Diriyah 超级街区（Hassan Allam × Urbacon JV） | https://gulfconstructiononline.com/ArticleTA/466026 | SAR27亿合同；160房+39套房+47套品牌住宅+45,000㎡办公+60,263㎡住宅，高定拼花契合奢华酒店定位 | 联系 Hassan Allam Construction Saudi 与 Urbacon 机电/精装分包体系 |
-| 3 | 基建招标 | Aman Hegra Resort, AlUla（UCC × Azhar Holding JV / KUN Investment） | https://cbnme.com/news/ucc-azhar-jv-lands-construction-contract-for-aman-hegra-resort-in-alula | 超奢度假村+品牌住宅已签约开工；KUN 家族办公室持股80%。Aman 品牌对材质规格极高 | 盯 UCC Holding 采购名单；Aman 系项目是拼花地板的标志性落地场景 |
-| 4 | 精装渠道 | Depa（沙特/UAE $259m 精装订单：Desert Rock Hotel、Amaala Yacht Club、Amaala 两家五星酒店） | https://gulfconstructiononline.com/ArticleTA/417832/Depa-snaps-up-%24259m-Saudi-Arabia,-UAE-fitout-orders | 中东最大室内精装集团，正在执行 RSG 体系精装订单，后续 Wave 2 采购在即 | Tier 1：直接建联 Depa 采购/供应链，送拼花样品册 |
-| 5 | 设计渠道 | Laura Hammett Studio 迪拜新工作室（2026-11 开业） | https://integratormedia.com/2026/11/07/laura-hammett-expands-to-the-middle-east-with-new-studio-in-dubai | 伦敦顶奢住宅设计室首次进中东，Riyadh 通过 Dgallerie 陈列；正扩 GCC 客户盘 | 新进市场的工作室急需本地材料供应伙伴，LinkedIn + 邮件双触达 |
-| 6 | 设计渠道 | DesignEQ 迪拜首工作室（Capricorn Tower, SZR） | https://zawya.com/en/press-release/designeq-opens-first-middle-east-studio-in-dubai-designed-like-a-luxury-hotel-2278123 | 奢华酒店/住宅设计所；客户含 Dubai Holding、Modon、Shamal、RAK Properties；设材料图书馆，欢迎供应商寄样 | 寄送方所拼花样品入其 material library，指定对接 GM Irma Coello Munoz |
-| 7 | 经销渠道 | Atelio（Dubai Rimadesio 独立展厅，Jumeirah St，700㎡） | https://zawya.com/en/press-release/atelio-opens-dubais-first-rimadesio-monobrands-showroom-2549529 | 区域高端设计家具/收藏级设计运营方，自费建意大利品牌展厅，有材料规格能力（R Academy 材料室） | 类 Lux & Beyond 模型候选经销商，评估代理拼花品类意愿 |
-| 8 | 经销渠道 | Minotti Riyadh 旗舰店（KAFD，与 Gallery Design 合作） | https://minottiriyadh.com/news | 利雅得 KAFD 金融区 620㎡ 旗舰展厅，合作方 Gallery Design 长期运营意式高端品牌 | Gallery Design = 利雅得高端渠道入口，重点开发 |
-| 9 | 经销渠道 | Sophia Home（利雅得 Sahara Mall 首店 2026 开业） | https://index-saudi.com/sophia-home-is-coming-to-riyadh | 创始人 Rasha Homsi 兼管 Patina Interiors（ISO 认证设计公司），UAE 已有 Galleria Al Maryah / Dubai Hills 店 | 设计+零售一体， suitable for 定制家具配套拼花；INDEX Saudi 展会常客 |
+| 1 | 基建招标 | Versatile International（迪拜石材项目管理顾问） | gulfconstructiononline.com/Article/488916 | 第三次连任 Diriyah Company 石材顾问，负责设计咨询+供应链+安装监督，覆盖 Diriyah 全资产组合。Diriyah 新签 SAR2.73bn（$720m）六家奢华酒店+三处住宅资产合同 | 天然石材顾问同时管饰面供应链——极可能影响硬木地板规格决策，查其官网联系渠道，以 Diriyah 酒店饰面材料为切入 |
+| 2 | 基建招标 | A&T Group Interiors（迪拜/Riyadh 精装龙头） | gulfconstructiononline.com/Article/385404 | 正在交付 Diriyah Gate Bujairi Terrace 两家餐厅精装（Somewhere Restaurant、Joe and The Juice）+ Palm Jumeirah 多个高端 F&B；入选 2026 CID Fit-Out Powerlist | GCC 高端精装 Tier 2 目标，Riyadh 有据点；邮件+LinkedIn 联系采购/材料负责人 |
+| 3 | 基建招标 | Depa Interiors / Deco（纳斯达克迪拜上市精装集团） | gc-worldwide.com/ArticleTA/259700 | 新获沙特 giga project 酒店包 AED100m（$27.2m），数周内第二个沙特大单；Deco 另获 Riyadh/Jeddah 奢侈零售精装 AED20m | 上市公司、决策透明：查其分包与材料采购流程，AED100m 级酒店包大概率含公共区地板规格 |
+| 4 | 基建招标 | ALEC FITOUT（迪拜）+ SAUDICO | alecfitout.ae/projects | 已交付沙特首家 W Hotel（KAFD）、Four Seasons Amaala（96 keys）、Wynn Al Marjan 岛等高端公区精装，含 FF&E | Amaala/Wynn 属 NOAH 目标 AVL 圈层；公区饰面含木地板，Tier 1 优先级 |
+| 5 | 基建招标 | ASAS Contracting | asas-projects.com/proj-kempinskiRiyadh.html | 承接 Riyadh Al Olaya 35层 Kempinski Al Qeshan（150房+10服务公寓）精装 | 高端酒店在建中，材料采购窗口仍开，邮件切入 |
+| 6 | 竞品/渠道 | HydeSourcing | hydesourcing.com/en/news/news-1786956948472 | 6月18日与 NEOM 总承包商签长期工程材料供应协议，成为 NEOM 战略材料供应商 | 竞争信号：中国供应链已直接打入 NEOM。核其是否涉及 HS 4418 类木地板；同时验证 NEOM 材料准入路径可复制 |
 
 ### 📊 市场情报（趋势参考）
-- **区域**: 沙特 GCC 超级工程
+- **区域**: 中东（GCC）
 - **内容**:
-  1. NEOM Oxagon 基础设施包进入最终报价阶段（开发盘总值 $49.3bn）；Highway 55 升级已收最佳终报；Enowa 污水厂 5 家投标（最高 $165m）——重基建为主，精装窗口尚在后段。
-  2. Diriyah Company 取消了 SAR717m One Hotel 主合同（Ashoka Buildcon–BEC Arabia JV，"业主内部原因"），或将重新招标——**重新招标=新切入点**，需盯 re-tender 公告。
-  3. 沙特建材供应链缺口明确：幕墙玻璃、铝板、高规格 MEP 与特种建材大量依赖国际采购（Saint-Gobain/AGC/Schüco 已布局），Red Sea 物流走廊扩容——拼花地板进口通道成熟。
+  1. 中东工程实木地板（engineered hardwood）2026–2035 预计年增 4–6%，住宅占需求 55–70%；Gulf 酒店项目支撑上限。宽板、天然哑光面、低排放胶粘剂、认证木材为溢价方向（IndexBox）。
+  2. UAE 组装拼花面板市场 5–7% CAGR，工程/多层拼花已占高端段 30–40% 份额；经销商越来越偏好「踢脚线+垫层+胶粘剂打包」的整体安装成本竞争（IndexBox）。
+  3. 海湾室内空调湿度约 28%，区域 ~87% 安装为工程结构——纯实木在该气候必然失败；HDF 核工程板以 7.2% 增速领跑，但酒店端规格师对其耐磨重修性存疑（marketmindsadvisory）。 → 方所多层实木+厚耐磨层定位与此完全吻合。
 
 ### 🏆 竞品动态
-- **Foglie d'Oro**: 发布 2026 新模块系列 **Aria**（可嵌大理石等饰材）；携 Arte Brotto 参展 Salone del Mobile 2026「SHAPED over TIME」（地板 2D→3D 墙地一体叙事）；Jumbo 板最长达 450cm×50cm。差异化卖点=设计师模块+超大规格，我方对位应强调定制拼花灵活性与交期。
-- **Parador**: 2026 新系列 **Harmonia**（宽板、3.6mm 橡木面层、暖棕色调）+ Maradune，主打可持续叙事；英国渠道 Grosvenor Flooring 等授权经销扩张。其 Trendtime 3 人字拼仍是中高端基准。
-- **Kährs**: UK 目录 217 产品/36 系列，规模碾压但同质化；暴露拼花定制能力反而是我方机会。
+- **Foglie d'Oro**: 米兰展 2026（4.21–26, Hall 14 D47）"SHAPED over TIME" 概念——地板从 2D 到 3D 延伸至墙面（Relevo 3D boiserie），木地板+家具一体化叙事；10 月再战美国 High Point Market（与 Artitalia 合作的美国官方伙伴模式）。区块链防伪技术为业内首个。
+- **Listone Giordano**: 米兰设计周 2026 四大设计师合作（Piet Boon / Patrick Jouin / Emanuel Gargano / Studio Oliosopatras "Supernova"）——以联名设计师驱动高端曝光。
 
 ### 💡 洞察/启发
-- **Amaala 今年已开业 8 家酒店**（含 Ritz-Carlton、Four Seasons、Rosewood、Six Senses、Jayasom），Phase 1 全开 → **Wave 2 (剩余17家酒店至2030) 的 FF&E/材料采购将陆续启动**，RSG 供应商门户 (neom.com/suppliers / redseaglobal.com) 注册是低成本高回报动作。
-- Diriyah One Hotel 合同取消再招标 + Waldorf/Aman Hegra 签约：**沙特奢华酒店精装是当下最强需求窗口**（秋冬季，避斋月），MAN & MAG、Urbacon、Depa 三条总包/精装线应立即启动英文+阿语介绍信。
-- 竞品集体押注「设计师模块+大理石/金属嵌饰」：方所可复制该叙事做 GCC 奢华酒店 lobby 场景营销。
+- **Diriyah 是当前最热的现金流项目**：2025 年授予近 $7.2bn 合同（同期 NEOM 仅 $70m），且新签 $720m 六家奢华酒店+三住宅资产；但也在收紧（取消 One Hotel $191m 合同）。建议把 Diriyah 广场酒店群的精装分包商列为 12 月客开主战场，NEOM 保持监测即可。
+- **"地+墙+家具"一体化**（Foglie d'Oro 3D boiserie 路线）与设计师联名（Listone Giordano 模式）是两大竞品共同叙事——方所可在中东市场以「拼花+墙板+定制家具」打包方案差异化切入高端酒店与别墅经销商渠道。
+- 打包供货（skirting/underlay/adhesive bundle + 安装培训 + 保修）正在成为中东经销商选商标准，方所报价单应按「整体安装成本」而非单片价格组织。
