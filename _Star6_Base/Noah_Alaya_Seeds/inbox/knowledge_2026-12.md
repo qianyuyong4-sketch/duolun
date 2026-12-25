@@ -82,3 +82,35 @@
 - 迪拜高端区（Al Quoz / Jumeirah St）正涌现一批"材料图书馆/specification studio"（Space by NGC、DesignEQ、Rimadesio R Academy、Atelio）——**样板入库=进入设计师比价篮**；方所应把样板盒定向送到这些工作室与设计事务所，而非只找贸易商。
 - 沙特本土设计工作室（ERA Culture Design、MAAS、Artworkmark）直接掌握 palace/villa 物料决策、部分自建木作车间，比迪拜设计公司更贴近真实采购——建议下一个中东猎手批次增大"利雅得本土设计工作室"身份词权重。
 - HDF 芯材 7.2% 增速警示：低价盘不要跟价，给经销商的报价话术应强调"多层实木结构=GCC 空调环境 87% 适配 + 25 年质保"的分层材质叙事。
+
+## [2026-12-24] 商业情报速报
+
+### 🔥 高价值线索（可直接跟进）
+| # | 类别 | 公司/项目名 | 链接 | 关键信息 | 行动建议 |
+|---|------|-------------|------|----------|----------|
+| 1 | Fit-out承包商(沙特·达曼) | ASAS Contracting（أساس المشاريع） | https://saudigulfprojects.com/2026/12/asas-contracting-36-million-sheraton-marriott-riyadh-fit-out-aramak-real-estate | 12月初签 Aramak Real Estate：SAR 135M（$36M）四星酒店群 fit-out——Four Points by Sheraton（179 房）+ Marriott Executive Apartments（336 房），利雅得 Al Narjis（Aramak Infinity）；范围含 flooring/墙饰/木作及 FF&E；家具与木作自有工厂 Bayt Alansari（达曼），但**无地板自制**；招标平台已标注 flooring/tiling/stone 为主包、分包窗口开放 | 立即邮件+电话触达 ASAS 采购/估算部，报"工程木地板+拼花分包供货"（多层实木、酒店耐磨层≥3.5mm、可做样板房）；Tier 1（当季最直接入口） |
+| 2 | Fit-out承包商(迪拜) | ALEC FITOUT | https://design-middleeast.com/alec-fitout-secures-aed400-million-in-q4-2026 | Q4 2026 获约 AED 400M：朱美拉 Zabeel Saray 373 间客房及套房翻新 + 一个 IP 主题乐园 theming；11 月在 RAK 启用 7,500㎡ 自有加工厂（木作/金属/玻璃/FRP/3D 打印），宣称降低对外协 specialist 依赖——地板不在自有产线 | 切入朱美拉 Zabeel Saray 翻新包的地板选型；邮件触达其采购，强调"多层实木+人字/鱼骨定制 + 迪拜本地库存/样品"；Tier 1 |
+| 3 | 设计工作室(迪拜新设) | Laura Hammett Studio（伦敦→迪拜） | https://gc-worldwide.com/ArticleTA/489254/interior-designer-laura-hammett-enters-mideast-with-new-dubai-studio | 伦敦获奖室内设计事务所 11 月在迪拜设工作室并更名 Laura Hammett Studio；其家居线 Laura Hammett Living 已由利雅得高端设计买手店 Dgallerie 代理——设计师品牌正以"迪拜工作室+沙特零售"双落点进中东 | 邮件+LinkedIn 触达迪拜工作室设计/材料负责人，寄方所橡木浅-中暖色人字拼/拼花样板盒，争取进入其材料库；Tier 2 |
+| 4 | 设计工作室(利雅得/迪拜) | Urjowan Alsharif Interiors | https://urjowaninteriors.com/studio | 2018 迪拜起步、现总部利雅得，主做海湾私人豪宅"quiet luxury"，创始人 Urjowan Alsharif（旧金山 AAU 室内建筑硕士）；12/2 入选 AD Middle East **AD100 2027** 榜单 | 邮件+IG 触达创始人/设计总监，附别墅人字拼+拼花案例；Tier 2 |
+| 5 | 设计工作室(迪拜/利雅得/伦敦) | EVA Interiors（سيماء المنصوري） | https://instagram.com/evainteriors | 多奖设计事务所（迪拜/利雅得/伦敦）；12 月发布利雅得 Maison Nomade 别墅（深色橡木/胡桃木+几何大理石）、迪拜别墅项目；参加 Downtown Design 2026 论坛 | 邮件+IG 触达，切其利雅得别墅项目的木地板选型；Tier 3 |
+| 6 | 开发商/超高端住宅(沙特) | DarGlobal · FENDI Casa Mansions（Wadi Safar, Diriyah） | https://saudigulfprojects.com/2026/12/darglobal-fendi-casa-seven-mansions-rayana-wadi-safar-diriyah-saudi-arabia | DarGlobal（LSE 上市奢华开发商）与 FENDI Casa 联名推出 Rayana 社区 7 栋私宅，室内由 FENDI Casa 设计；Rayana 基建 SAR 338M 已于 6 月授标 Compass + Bin Omairah | FENDI Casa 系意大利木作体系，联名豪宅大概率欧标定制拼花——经 DarGlobal 采购或 FENDI Casa 指定供应商切入；Tier 2 |
+| 7 | 材料规格平台(迪拜) | The Archispace（Al Quoz 建筑师材料图书馆） | https://thearchispace.com/library/wood-and-flooring | 迪拜 Al Quoz 面向建筑师/设计师的材料选型平台，设 wood & flooring 专类目，engineered wood 在列——典型"样板入库=进入设计师比价篮"渠道 | 申请将方所橡木拼花/人字拼样板纳入其 wood & flooring 目录；邮件触达采购/选型团队；Tier 2 |
+| 8 | 开发商/酒店(阿布扎比) | Royal Development Holding · Al Reem 三品牌公寓（12/15 授标） | https://saudigulfprojects.com/2026/12/royal-development-holding-reem-island-rotana-radisson-residences-main-construction-contracts-abu-dhabi | 12/15 授出 AED 1B+（$272M）主体施工：Rotana Residences North（197 套）/South（242 套）/Radisson Residences（925 套），总包 Al Diyar 与 Abu Dhabi Land——刚进施工期，精装期在 2027 后 | 记录总包（Al Diyar / Abu Dhabi Land）为后续地板分包触点，贴"2027 精装时段跟踪"标签；Tier 3 |
+| 9 | 开发商(沙特) | DarGlobal · Trump Plaza Jeddah 主体施工（12/14） | https://saudigulfprojects.com/2026/12/trump-plaza-jeddah-main-works-contractors-dar-global-1-billion | 12/14 主体授标 Compass Project Contracting + Standard Alliance；吉达 Amaya 100 万㎡ 综合体（住宅/服务公寓/A级办公/联排），项目值 $1B+ | 记总包方，待精装包释放；Tier 3 |
+
+### 📊 市场情报（趋势参考）
+- **沙特供给节奏**: RSG 12/7 开 FAENA The Red Sea（Shura 私岛，品牌美洲外首店，为 2026 年 RSG 第 13 家开业绩）；12/21 开 Shura Marina（159 泊位，可泊 125 米、含 superyacht 专用设施）——2026 交付潮收尾，2027 起转入**运营期升级/翻新与小体量 F&B/客房调整**的地板需求。
+- **GCC 拼花贸易结构（IndexBox 2026）**: GCC 组装拼花板消费 Oman 约 47%（1,700 万㎡），沙特 780 万㎡、UAE 760 万㎡；但 **UAE 为最大进口方 $27M（占 GCC 进口 52%）、沙特 $10M（20%）**——高端拼花仍经 UAE 转口/分销为主；GCC 进口均价 $2.5/㎡ vs 出口价 $1.7/㎡，价差持续扩大=高端进口段价值上行。
+- **中东工程硬木盘（IndexBox）**: 2026-2035 年增 4-6%，高端进口依赖 60-80%，本地只做分销/裁切/涂装/安装；与 12-23 结论一致，进一步说明"工厂直供+本地库存/加工"是唯一可持续定位。
+- **风险信号（KSA Intelligence）**: PIF 正把"横向基建"留在自己手里、竖向开发风险转给私营——Qiddiya 估 SAR 3.8B 促成工程给本地承包商、New Murabba 售地给 Asas Makeen；**Diriyah、Red Sea、Roshn 被列为 paused**，NEOM 转为"运营型招标"（Neom Bay 机场 5 年运营）。→ 跟标须降权 NEOM/RSG 新增图标类，增权利雅得酒店 fit-out 与私营开发商。
+
+### 🏆 竞品动态
+- **Kährs**: 获 2026 Interiors Monthly Awards「最佳实木/工程木地板供应商」（读者投票）；10 月获 Floor Covering Weekly GreenStep 2026 国际奖（2025 年 97% 能源可再生、Scope1+2 降 92%、2040 净零）；11/12 挪威公司获「Årets NOBBer」——竞品正以**认证/数据合规**构筑 spec 端壁垒（NOBB 类本地建材数据库完整度直接决定其进入北欧规格清单）。
+- **Listone Giordano**: Natural Genius·Supernova（Pietro Olioso）在米兰 Spazio121 做设计师专场（150+ 建筑师/设计师到场，Andrea Margaritelli 亲讲），延续"设计师联名+文化沙龙"打 spec 渠道。
+- **渠道信号**: NGC（Space by NGC，Al Quoz 5,400 sqft 规格工作室）获 Middle East Awards 2026「Retail Fit-Out Project of the Year」，其 flooring 品牌线仅为 bloq/suminoe/best wool/cormar/rols（纺织/地毯为主）——**无欧洲实木拼花品牌，是方所可挤入的空位**。
+
+### 💡 洞察/启发
+- 本周最锐利的机会是**利雅得酒店 fit-out 分包窗口**：ASAS 这类"自有木作工厂但无地板产线"的 fit-out 承包商，是方所工程木地板的天然上游（对标 12-23 的 Spazio 逻辑）。建议建立一张"沙特 fit-out 承包商清单"（ASAS、Spazio、ALEC FITOUT、Depa Interiors、Umm Al Qura 等），按"是否自有木作/是否有地板产线"打标，凡"有木作无地板"者列为一级。
+- **AD100 Middle East 2027 榜单（12/2 公布）是现成的 spec 端名单**：Urjowan 已入表，建议下一批中东猎手直接把 AD100 MENA 2027 全部事务所拉出来比对 ZOE 去重池，按"迪拜/利雅得"分两批投样板盒。
+- **风险对冲**：PIF 把 Diriyah/Red Sea/Roshn 列为 paused + NEOM 转运营标 → 2027 主线应从"gigaproject 图标"切到"利雅得酒店群 + 私营奢华开发商（DarGlobal、Aramak、Royal Development）"，客单价虽小但决策链短、精装招标密集。
+- **规格壁垒预警**：Kährs 用 GreenStep/EHG/NOBB 类第三方认证数据在抢 spec 入口；方所若进中东/欧洲设计师材料库，须备齐 EPD、FSC/PEFC、ISO 及沙特 SASO SABER 文件，否则只能停在价格盘。
