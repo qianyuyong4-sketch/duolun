@@ -114,3 +114,34 @@
 - **AD100 Middle East 2027 榜单（12/2 公布）是现成的 spec 端名单**：Urjowan 已入表，建议下一批中东猎手直接把 AD100 MENA 2027 全部事务所拉出来比对 ZOE 去重池，按"迪拜/利雅得"分两批投样板盒。
 - **风险对冲**：PIF 把 Diriyah/Red Sea/Roshn 列为 paused + NEOM 转运营标 → 2027 主线应从"gigaproject 图标"切到"利雅得酒店群 + 私营奢华开发商（DarGlobal、Aramak、Royal Development）"，客单价虽小但决策链短、精装招标密集。
 - **规格壁垒预警**：Kährs 用 GreenStep/EHG/NOBB 类第三方认证数据在抢 spec 入口；方所若进中东/欧洲设计师材料库，须备齐 EPD、FSC/PEFC、ISO 及沙特 SASO SABER 文件，否则只能停在价格盘。
+
+## [2026-12-25] 商业情报速报
+
+### 🔥 高价值线索（可直接跟进）
+| # | 类别 | 公司/项目名 | 链接 | 关键信息 | 行动建议 |
+|---|------|-------------|------|----------|----------|
+| 1 | 设计工作室(迪拜·酒店) | Claire Dominics Buro | https://clairedominicsburo.com | 迪拜奢华酒店+住宅室内设计/内装事务所（属 Globinter Group，背后有 20+ 年 contracting/fit-out 经验，自有 joinery 能力）；服务 Accor(Raffles/Fairmont/Mövenpick)、Marriott、Hilton；2026 新开 Al Quoz 创意空间（Goshi Warehouse City, 19D St，含 design library + 石材/木材/纺织材料库）；入围 CID Awards 2026「最佳酒店室内设计概念」(Marjan Resort)；创始人 Claire Svetlana Ordovskaya Tanaevskaya，电话 +971 58 545 5484 | 邮件+LinkedIn 触达创始人/材料负责人，寄方所橡木浅-中暖色人字拼/拼花样板盒入其材料库，定位酒店客房区工程拼花分包；Tier 2 |
+| 2 | 施工总包(利雅得) | Al Ajlan 综合体 EPC（MAS Engineering & Construction 中标） | https://tenderleadsdaily.com/o/al-ajlan-riyadh-mixed-use-complex-22-storey-345-room-five-star-hotel-1-n26120406.html | 12/01 授标：利雅得 22 层 345 房五星酒店 + 10 栋写字楼 + 50+ 商铺（约 13.5 万㎡ BUA），业主 Al Ajlan Real Estate；招标平台明确「interior fit-out」在分包包件清单内，status = subcontracting open | 邮件触达 MAS 采购/估算，登记为酒店+办公分包档口；当前土建期，贴「2027 精装跟踪」；Tier 3 |
+| 3 | 设计端(利雅得·Qiddiya) | Qiddiya 国家高尔夫俱乐部会所+学院（27,000㎡） | https://meed.com/contractor-wins-qiddiya-golf-clubhouse-contract | 12/24 MEED：Qiddiya 27,000㎡ 公共 clubhouse + academy 施工合同已授（承包商名待确认，MEED 付费墙）；设计由 Patterson's 主笔、DSA 任 Lead Design Consultant；永久会所/练习场/学院 2028 开放（球场 2026-10-30 已开，Golf Saudi 五年运营）；建筑含「Social Wellness Hub」等大面精装公共区 | 通过设计端 DSA/Patterson's 切入 spec（比追总包更早），推酒店/F&B 级工程拼花+3D 木饰面；Tier 3（设计端优先） |
+| 4 | 设计/木作(迪拜) | Casa Vogue Design LLC | https://casavogue.ae/deira-showroom | 迪拜 Deira（Al Maktoum Rd）室内建筑+定制木作工作室，自有 25,000 sq ft joinery 车间；材料库 1,000+ 意大利大理石/木饰面样板（美国胡桃、烟熏橡木、枫木 sycamore）+ Dedar/Loro Piana 级面料；走「全屋定制」高端私宅路线 | 可作高端私宅渠道方：邮件触达设计/采购，提案多层实木拼花/人字拼作为其地板品类补充（其强项在木饰面≠地板）；Tier 3 |
+| 5 | 开发商/酒店(沙特·AlUla) | AlUla 文化绿洲四星遗产酒店（Riblah Hospitality） | https://brentdesk.com/hospitality/royal-commission-for-alula-partners-with-riblah-hospitality-to-develop-four-star-heritage-hotel | 12/01 公布、12/10 报道：皇家 AlUla 委员会（RCU）以土地租赁方式引入 Riblah Hospitality 开发运营 AlUla Cultural Oasis 四星遗产酒店；紧接 Aman Hegra 主体授标之后的中体量项目 | 记录 Riblah 为 AlUla 系新运营商，待设计/EPC 招标前接触；Tier 3 |
+
+### 📊 市场情报（趋势参考）
+- **沙特落地成本结构（BAIER 2026 比较）**: 沙特 5% 关税 + 15% VAT = 到岸综合税负约 **20.75%**；UAE 5%+5% = **10.25%**（可抵扣）。沙特每批货需 **SABER 的 PCoC（产品符合证书，按型号）+ SCoC（装运符合证书，按柜）**，两者缺一不可清关；UAE 需 ECAS/DCL 认证 + EN 13501-1 防火报告（复合木板需 ASTM E1333/D6007 甲醛报告）→ 报价单必须先算「落地价 + 认证文件」而非 FOB。
+- **沙特价格带（IndexBox 2026）**: 沙特工程木地板 75-85% 依赖进口；工程拼花已占价值量 35-45%；土耳其/中国中端落地 USD 18-35/㎡，欧洲高端零售 USD 45-90/㎡，欧系溢价达 2-3 倍；橡木为第一大材种，德国/瑞典/意大利盘踞 premium 段。
+- **沙特渠道结构**: 「直接项目销售（承包商/开发商/fit-out）」为最大销量渠道，spec 影响力集中在建筑师/室内设计/项目顾问——须在设计期介入，零售展厅只覆盖翻新客群。
+- **沙特未授标在建盘子**: 约 **USD 1.5 万亿**未授标施工管线（沙特为区域最大未来 spec 市场）；UAE 是 premium/design 基准市场。
+- **需求侧变化（12-24 已记）**: PIF 持有横向基建、竖向下放私营；Diriyah/Red Sea/Roshn 暂停 → 增量在利雅得酒店群 + 私营奢华开发商（DarGlobal/Aramak/Royal Development）+ AlUla 系。
+
+### 🏆 竞品动态
+- **Foglie d'Oro 借道美国多品牌平台（12/18 Dezeen）**: 墨西哥石材巨头 **Grupo Arca** 在迈阿密艺术周推出新品牌 **The Woodshop**（专做建筑木），选品含 **Foglie d'Oro Collection**、Belgiqa（比利时）、Weitzer（奥地利）、Comporta（欧橡）、Carmel（美红橡）、Megève（法橡）；配套 Nicolas Schuybroek × Belgiqa 装置；CEO José Fernández；目标客群设计师/开发商/建筑师。→ **竞品已从「单品牌店」升级为「石材平台+多木品牌」捆绑进 spec 渠道**（与迪拜 NGC/Atelio 的 material library 打法同构）。
+- **设计师联名拼花成为通用招数**: 澳洲 Tongue & Groove × Catherine Martin（4 届奥斯卡美术设计）推出 6 款模块化拼花 Parterre（11/03）；美国 Stuga × Sarah Sherman Samuel 推「Bloks」8/12 英寸方形拼花（11/17）。→ 拼花正被叙事化为「可组合、可定制」的设计品类，而非规格品。
+- **中国厂低价出海加压（12/09）**: ZENDA（浙江南浔）发布「全球热销工程地板」8 款，含宽板欧橡/人字/鱼骨，**起价 USD 15/㎡、1 柜起订**，提供 spec 支持/调色/楼梯配套——价位段与沙特中端 18-35 USD 正面重叠。
+- **北美零售端（12/16）**: Martha Stewart × Town & Country Living 推四条线（engineered LVT / hybrid / 防水 laminate，含 Arbor Hill Herringbone），2027-04 上市，SURFACES 2027 首发 → 品牌 IP 继续挤压实木皮拼花在北美家装零售的溢价空间（与我方目标客群不重叠，作为价格锚点参考）。
+
+### 💡 洞察/启发
+- **「石材/瓷砖大平台 + 木地板专区」是 2026 年渠道主形态**：Arca（迈阿密）、NGC（迪拜 Al Quoz）、Atelio/Rimadesio R Academy（朱美拉街）都在把多品牌板材/木料装进 material library。方所应把「样板入库」当成一个独立打法：准备**带 EPD/FSC/SABER 文件 + 案例卡**的样板盒，而不是纯卖样品。
+- **Al Ajlan / Qiddiya 高尔夫会所两案给出同一个动作**：利雅得非酒店类「公共建筑精装」（会所、学院、办公、Wellness Hub）是酒店竞标之外的次级流量池，方所的设计师渠道话术应从「酒店」扩展到「公共+会所+宗教/文化空间」。
+- **成本结构决定报价逻辑**：沙特到岸税负 20.75% + 双证书，UAE 仅 10.25% ↔ 这解释了为何 GCC 高端拼花 52% 进口额走 UAE 再转口。方所可把「迪拜保税仓/本地库存」作为对沙特经销商的核心卖点（对抗 ZENDA 式 $15/㎡ 的低价，靠交期+合规文件+本地库存拉开差距）。
+- **竞品设计联名已趋饱和**：Tongue & Groove×Catherine Martin、Stuga×SSS、Listone Giordano×Piet Boon/Jouin 都在做同一件事。方所若做联名，应绑定「中东本地设计师/阿拉伯纹样 + 模块化几何」而非再抄欧洲设计师叙事，才可能在 AlUla/利雅得设计圈有话题度。
+- **待办**：把 Claire Dominics Buro（迪拜酒店 fit-out 工作室）、Casa Vogue（迪拜 25,000 sq ft 木作）两个「有木作无地板」主体加入「迪拜/利雅得 fit-out 承包商清单」；把 Qiddiya 高尔夫会所设计方 DSA/Patterson's 记为 spec 端联系人。
