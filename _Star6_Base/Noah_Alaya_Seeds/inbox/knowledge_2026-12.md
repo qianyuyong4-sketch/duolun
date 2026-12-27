@@ -145,3 +145,37 @@
 - **成本结构决定报价逻辑**：沙特到岸税负 20.75% + 双证书，UAE 仅 10.25% ↔ 这解释了为何 GCC 高端拼花 52% 进口额走 UAE 再转口。方所可把「迪拜保税仓/本地库存」作为对沙特经销商的核心卖点（对抗 ZENDA 式 $15/㎡ 的低价，靠交期+合规文件+本地库存拉开差距）。
 - **竞品设计联名已趋饱和**：Tongue & Groove×Catherine Martin、Stuga×SSS、Listone Giordano×Piet Boon/Jouin 都在做同一件事。方所若做联名，应绑定「中东本地设计师/阿拉伯纹样 + 模块化几何」而非再抄欧洲设计师叙事，才可能在 AlUla/利雅得设计圈有话题度。
 - **待办**：把 Claire Dominics Buro（迪拜酒店 fit-out 工作室）、Casa Vogue（迪拜 25,000 sq ft 木作）两个「有木作无地板」主体加入「迪拜/利雅得 fit-out 承包商清单」；把 Qiddiya 高尔夫会所设计方 DSA/Patterson's 记为 spec 端联系人。
+
+## [2026-12-28] 商业情报速报
+
+### 🔥 高价值线索（可直接跟进）
+| # | 类别 | 公司/项目名 | 链接 | 关键信息 | 行动建议 |
+|---|------|-------------|------|----------|----------|
+| 1 | 基建招标(利雅得) | THEE ERTH 综合体（TGCC Middle East 联合体有条件中标） | https://gcctendernews.com/article/saudi-tender-watch-issue-18 | 12/20 披露：ERTH Real Estate 授出 SAR 3.69bn（$984M，不含VAT）有条件标，TGCC ME 占 40%≈SAR1.476bn；项目在利雅得 Al Yasmeen（King Fahad Rd，邻 KAFD），含写字楼塔+**Raffles 酒店塔**+含 **Sofitel 的长住公寓塔**+奢华住宅+购物中心；首期工期 30 个月，正式签约须在无条件授标后 90 天内完成。招标平台原文提示：MEP/facade/**fit-out 分包商应在最终授标前完成 TGCC Middle East 注册** | 立刻在 TGCC ME 供应商系统登记（地板品类），锁定 Raffles/Sofitel 两塔的客房区工程拼花；Inmar 已签收购 TGCC ME 49.49%，决策链可经 Inmar（Nomu 上市）侧面核实；Tier 1（当季最高价值入口） |
+| 2 | 酒店翻新(麦加) | Makkah Hotel and Towers 客房分期翻新（Roots Innovative Industrial 承包） | https://mcdc.com.sa/news-and-media/MCDC%20Signs%20a%20Contract%20for%20Makkah%20Hotel%20and%20Towers%20Rooms%20Renovation%20Works | MCDC 7/6 签 SAR 372M（19 个月，至 2028-01）客房翻新：Hotel 10 层×2 期（2026-07→2027-01），Towers 分 4 期做 T2/T5/T3/T6（→2028-01）；钥匙数 609→619、824→883；**公共区/大堂/餐厅/后勤区升级在后续包件**；为保斋月+朝觐不停业采用分楼层切块施工 | 现处执行期且后续包件待开：邮件+电话触达 Roots Innovative 采购/项目总监，主打「分楼层、低停业、低噪音安装+本地库存补货」的多层实木拼花方案；同时接触 MCDC 资产部争取后续公共区包；Tier 1 |
+| 3 | 基建招标(利雅得·Diriyah) | Diriyah Square 5 酒店+3 住宅两包总包（MAN & MAG JV / Urbacon Saudi） | https://saudigulfprojects.com/2026/10/diriyah-company-awards-728-million-contracts-for-five-luxury-hotels-and-three-residential-assets | $727.9M（SAR2.729bn）两包：MAN&MAG JV $353.1M（3 酒店+2 住宅）、Urbacon Saudi $374.8M（3 酒店+1 住宅），**合同范围明确含 interior fit-out**；Diriyah 累计已授标超 SAR120bn，2026 年住宅开始交付 | 这两个总包是 12-03 条目「找到中标总包→切入精装分包」的具体落地对象：分别向 MAN&MAG（MAN Enterprise）与 Urbacon 采购部登记地板分包；Tier 2（授标已 3 个月，精装包可能已在采购） |
+| 4 | 木作fit-out(巴林/迪拜) | Havelock One Interiors（Askar 工厂） | https://design-middleeast.com/havelock-one-transforms-the-meat-co-into-a-three-level-dining-destination-in-bahrain | 20 年老牌 GCC fit-out：巴林 Adliya 三层餐厅 13,250 sqft 改造（含结构加固、2 部电梯、屋顶加建），joinery 全部自有 Askar 工厂生产；另与 PMKConsult 完成 RAK Academy Khuzam 全校翻新（Marjan 业主） | 「有木作工厂无地板线」典型对象，补入 fit-out 清单：向其采购提「工程木地板+人字拼分包供货」，巴林/RAK 项目可共享库存；Tier 2 |
+| 5 | 设计工作室(迪拜) | LC Interiors（Business Bay） | https://lcinteriors.ae/villa-interior-design-dubai | 创始人/主设计师 Lana Challis（M.Arch，莫斯科+迪拜 10 年，2023 设所），**接单人手机 +971 58 551 9645**；项目集中在 Dubai Hills / Emirates Hills / Arabian Ranches / Al Barari / Jumeirah Islands / Za'abeel；**核心用材明确为 engineered oak、walnut、herringbone oak、smoked oak**，明言「选 AC 干燥环境下不变形的工程木皮」；接单以别墅整案+定制木作设计为主，含材料选型服务 | 直接 WhatsApp/电话触达 Lana Challis，寄方所浅-中暖橡木人字拼+拼花样板盒；话术锚「Gulf 空调 28% RH → 必须多层结构」，与她自己的选材逻辑完全同频；Tier 2（决策人单线可直连） |
+| 6 | 设计工作室(迪拜) | Nikki Bisiker Design Studio | https://gulfconstructiononline.com/ArticleTA/467176/nikki-bisiker-design-studio-unveils-african-inspired-luxury-villa-in-tilal-al-ghaf | 迪拜工作室（刚由 Nikki Bisiker Interior Design 更名，扩展为建筑/室内/景观/FF&E/procurement/定制的全流程）；Tilal Al Ghaf（Majid Al Futtaim）Elysian Mansions 豪宅已完成设计、**现处 interior execution 阶段**，材料调性=多层天然木+有机质感+quiet sophistication | 执行期=材料已定但仍在采购窗口：邮件+IG 触达其 procurement 负责人，推深色橡木/胡桃拼花+定制木饰面；Tier 2 |
+| 7 | 设计工作室(迪拜) | Venne Studio | https://maison.marieclairearabia.com/venne-studio-finds-a-new-language-for-luxury-in-dubais-the-springs | 双创始人 Melissa Charlier（LinkedIn 可查）+ Lina Kobeissi，2021 起做 boutique 室内；12 月案例=The Springs 三卧别墅改造（法籍业主、Parisian elegance、以材质与比例而非色彩做奢华）；活跃在 Marie Claire Arabia / identity / e-architect 等区域设计媒体 | 小体量精品工作室，做长期样板入库（寄样板盒+案例卡）；Tier 3 |
+| 8 | 基建管道(沙特) | ABHA 国际机场 PPP（Vision Invest + ASYAD + daa 联合体，30 年） | https://gcctendernews.com/article/saudi-tender-watch-issue-18 | 12/24 签 30 年 BTO：融资+建设+运营新航站楼，2030 年 700 万客流、全期 1300 万+；联合体**尚未定 EPC 总包** | 早于 EPC 阶段植入：经 daa International（都柏林，机场运营方）或其未来 EPC 接触航站楼贵宾室/商业区精装；记「2027 航站楼 EPC 跟踪」；Tier 3 |
+| 9 | 住宅管道(吉达) | Al Akaria 购入 ROSHN MARAFY 四宗地（约 1,150 套住宅） | https://gcctendernews.com/article/saudi-tender-watch-issue-18 | 12/22 披露 SAR 264.09M 地价；G+15 约 1,150 户+3,000㎡ 商铺，开发期最长 48 个月；**设计与施工均未招标** | 作为 2027-2028 住宅批量地板的外围管道记录，向 Al Akaria 设计管理部先登记；Tier 3 |
+
+### 📊 市场情报（趋势参考）
+- **中东地板大盘（BAIER 汇总 2026）**：中东 flooring & carpet 市场 2026 年 USD **10.26bn** → 2033 年 **16.69bn**（7.2% CAGR）；工程木地板全球 2026 年 USD 19.0bn → 2031 年 24.4bn（5.1% CAGR），中东非增速低于亚太但单价带高。
+- **价格带（IndexBox 2026 中东 wood core panel）**：标准级（胶合板芯/印刷或合成木皮 8-12mm）FOB **USD 15-25/㎡**，到阿联酋口岸落地 **20-32**；高端级（真木皮+厚耐磨层+14-20mm）FOB **30-50**，落地 **40-65**；高端段年增 **8-10%**，快于大盘 5-7%。
+- **供给格局（IndexBox）**：中国占中东进口量 **55-65%**、东南亚 20-25%、欧洲仅占进口金额约 10%（面积更小）→ 欧系卖的是「perceived quality 溢价」，中国工厂若要走高端必须在**认证文件+本地库存+交期**上补位，否则被归到 USD15-25 价格盘。主要口岸：Jebel Ali / Dammam / Hamad；中国→迪拜海运 35-45 天，经销商常备 8-12 周库存。
+- **成本信号**：世界银行 Pink Sheet 11 月木材价格指数 **81.2**（环比 -0.4%）——原料端平稳偏弱，2027 上半年报价窗口相对有利。
+
+### 🏆 竞品动态
+- **渠道被独家锁死的速度在加快（本周新增 4 例）**：Lobo & Listone（迪拜 Al Quoz 新开 Studio，自述为 **Hakwood 与 OSCARONO Paris 的独家区域代理**，12 月推 Gemme di Legno「木+石」三色组合）；Darkoob（迪拜，代理奥地利 **Weitzer**，1831 年七代家族厂）；Armada Casa（利雅得，**Havwoods** 沙特伙伴，已做 KAFD Tadawul Tower 与 Diriyah Samhan 车场项目）；Floorworld（**Swiss Hardwoods** 独家）。→ 迪拜/利雅得「欧洲实木拼花」货架基本被现有独家占满，正面打经销商渠道的性价比在下降。
+- **Listone Giordano**：Natural Genius 的 **Opera Aperta**（× studio Piet Boon）进入社媒主推期，叙事=「从文艺复兴建筑立面取形转译到水平面」——设计师联名仍在往「建筑史/文化」方向加深。
+- **Kährs**：在美推 **Kährs Life Authentic**（TISE 2026 首发，延续 2022 Life Essential 体系）——竞品在实木皮之外补「认证+易装」产品线抢中端。
+- **渠道形态**：ME FITOUT（迪拜投资公园自有工厂）完成阿布扎比 Reem Eleven 25 层住宅 20 层 joinery；并引用「UAE 室内 fit-out 市场 2030 年将超 USD **4.13bn**」——fit-out 承包商集中化+自有工厂化，意味着地板是它们**唯一必须外购的大宗面层**。
+
+### 💡 洞察/启发
+- **本周两条最硬的机会同一逻辑：在营资产的「分阶段翻新」**。Makkah Hotel（分楼层切块，24 小时不停业）与 ALEC 的 Zabeel Saray 373 间客房翻新、Museum of the Future 改造，都是「边营业边施工」——这类项目的地板选型标准不是最贵而是：**可分区分批交付、低噪音低尘安装、补货随时可匹配同批次色号**。方所应准备一份「Operating-Hotel Retrofit Kit」文件（分批交付排期 + 同批次色号保障 + 锁扣/胶粘两种工法 + 沙特 SABER 文件包），这比再发一本产品册有用。
+- **THEE ERTH 是 2027 年 Raffles+Sofitel 双塔的唯一入口，且窗口很窄**：联合体尚未正式签约，平台明说 fit-out 分包商要在「最终授标前」注册 TGCC ME。建议本周内完成 TGCC ME 供应商注册，并同步经 Inmar（持股 49.49%，Nomu 上市、有公开 IR）核实采购口径。
+- **渠道结论要从「找经销商」改为「找 fit-out + design spec」**：Hakwood/OSCARONO/Weitzer/Swiss Hardwoods/Havwoods 已分别被 Lobo&Listone、Darkoob、Floorworld、Armada Casa 独家占位（且都是本轮 12 月才完成布局）。方所的可动空间集中在：①无地板线的 fit-out 总包（Havelock One、ASAS、Spazio、ALEC、ME FITOUT）；②独立设计工作室（LC Interiors、Nikki Bisiker、Venne、ERA Culture）；③材料图书馆（Space by NGC、The Archispace）。
+- **中国厂的真实对手不是欧洲厂而是「北美学」的中端段**：中国占量 55-65% 但集中在 USD15-25 FOB；高端段（FOB 30-50）仅欧洲/北欧把持。方所报价若低于 USD 30/㎡ FOB 会被归入中国盘，若要走 spec 渠道就必须先补齐 EPD/FSC/SABER + 本地库存能力，把「中国产能」翻译成「欧洲同级合规」。
+- **待办**：①在「沙特/迪拜 fit-out 承包商清单」新增 Havelock One（巴林 Askar 工厂）、ME FITOUT（迪拜投资公园工厂）；②新增「已锁独家渠道」黑名单区：Lobo&Listone(Hakwood/OSCARONO)、Darkoob(Weitzer)、Armada Casa(Havwoods)、Floorworld(Swiss Hardwoods)、Span/Royal Parquet 系，避免下一批猎鹰重复触达；③准备 Operating-Hotel Retrofit Kit 文件。
