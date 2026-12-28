@@ -179,3 +179,36 @@
 - **渠道结论要从「找经销商」改为「找 fit-out + design spec」**：Hakwood/OSCARONO/Weitzer/Swiss Hardwoods/Havwoods 已分别被 Lobo&Listone、Darkoob、Floorworld、Armada Casa 独家占位（且都是本轮 12 月才完成布局）。方所的可动空间集中在：①无地板线的 fit-out 总包（Havelock One、ASAS、Spazio、ALEC、ME FITOUT）；②独立设计工作室（LC Interiors、Nikki Bisiker、Venne、ERA Culture）；③材料图书馆（Space by NGC、The Archispace）。
 - **中国厂的真实对手不是欧洲厂而是「北美学」的中端段**：中国占量 55-65% 但集中在 USD15-25 FOB；高端段（FOB 30-50）仅欧洲/北欧把持。方所报价若低于 USD 30/㎡ FOB 会被归入中国盘，若要走 spec 渠道就必须先补齐 EPD/FSC/SABER + 本地库存能力，把「中国产能」翻译成「欧洲同级合规」。
 - **待办**：①在「沙特/迪拜 fit-out 承包商清单」新增 Havelock One（巴林 Askar 工厂）、ME FITOUT（迪拜投资公园工厂）；②新增「已锁独家渠道」黑名单区：Lobo&Listone(Hakwood/OSCARONO)、Darkoob(Weitzer)、Armada Casa(Havwoods)、Floorworld(Swiss Hardwoods)、Span/Royal Parquet 系，避免下一批猎鹰重复触达；③准备 Operating-Hotel Retrofit Kit 文件。
+
+## [2026-12-29] 商业情报速报
+
+### 🔥 高价值线索（可直接跟进）
+| # | 类别 | 公司/项目名 | 链接 | 关键信息 | 行动建议 |
+|---|------|-------------|------|----------|----------|
+| 1 | 基建招标(利雅得·Expo 2030) | Expo 2030 利雅得·沙特国家馆 + The Icon（SBJV = Albawani + Six Construct 中标） | https://houseofsaud.com/expo-2030-riyadh-2-4-billion-landmark-construction-contracts-december-2026 | 12/28 由 SPA 公告：两栋标志建筑合授 SAR 2.4bn，主包为 SBJV（Albawani + Six Construct 合资）；沙特馆为永久建筑（展期 2030-10-01→2031-03-31，预计 4,200 万人次）；此前 Nesma & Partners 拿首包公用/土建（2025-12）、Al Yamama 拿内部道路/水暖电（2026-04）；The Icon 含垂直花园/露台/演出场地/观景层；**souqs 与 district cooling 采购仍在推进，pavilions 包件 6 Jan 2027 截标**；Expo Village SAR 3.2bn 已与 Mohammed Al Habib 签（2,300 套公寓/5,500 人） | 立刻在 SBJV（Albawani / Six Construct）供应商系统登记地板品类，锁定两栋永久/半永久建筑 + 社区公寓（2,300 套）的工程拼花；Tier 1（当季最大单一精装机会） |
+| 2 | 基建招标(沙特·2034世界杯) | 体育部 45,000 座 FIFA 级球场总包资格预审（12/29 截止） | https://gcctendernews.com/article/saudi-tender-watch-issue-18 | 11/29 发出、12/4 MEED 报道：新建/翻新 45,000 座球场（利雅得等多城，含训练场、能源中心、retail、公用工程与公共空间）；门槛：近 10 年交付过 45,000 座球场 + 沙特 SAR3bn 以上项目；须有国际球场 lead designer；JV 成员不得超 65%；未注册伙伴须先设沙特实体；合同形式可能 design-and-build + 部分球场 ECI（早期承包商介入） | 记录为 2027 主线管道：ECI/设计阶段即可被 spec，比等总包分包更早；与球场 lead designer / 体育场馆设计院建立联系；Tier 3（管道级） |
+| 3 | 住宅管道(迪拜/RAK) | Damac 2026 年授出 AED 15.8bn 施工合同（12/24 披露） | https://realtimes.co/news/damac-awards-aed-15-8bn-of-construction-contracts-in-2026 | 覆盖 Damac Riverside / Islands / Lagoons / Hills / Hills 2；12 月新增：中国能建 DAMAC Riverside AED 1,600M+、Al Shafar National Contracting（ELO towers, Hills 2）AED 600M+、NCTC（Tahiti 1, Islands 2）AED 300M+；全年订单对应 2027 起交付 → 批量公寓精装地板在 2027-2028 集中释放 | 把中国能建（Riverside，中资总包更易对接）、Al Shafar、NCTC 三家记为 2027 批量地板触点；Tier 2（跟踪，非当前招标） |
+| 4 | Fit-out承包商(迪拜/RAK) | Interiors International Industries | https://zawya.com/en/press-release/companies-news/the-luxe-developers-awards-an-aed150mln-contract-as-interior-fit-out-progresses-at-oceano-jgvhb3jh | 迪拜总部 turnkey fit-out 20+ 年（中东/欧洲/非洲/印度洋）；6/30 与 The Luxe Developers 正式化 AED 150M（$39.4M）Oceano（Al Marjan Island，两栋互联塔 225 套超奢住宅 + 11 零售，总盘 AED 1.5bn，已售罄）精装合同，主包为中国建筑 CSCEC，现处 finishing 阶段；Group Director Jonathan Peters | 邮件触达其采购/项目总监（Jonathan Peters 可点名），提案多层实木 + 人字拼高端住宅方案、本地库存补货；Tier 2 |
+| 5 | 设计工作室(迪拜 Al Quoz·沙特别墅批量在建) | ELE Interior | https://eleinterior.com/villa-maravilla | 2018 年由 Leali Ezzat 创立，现 50 人团队（技术设计/CAD/效果图）；**2026 CID Awards 最佳住宅翻新室内设计概念奖**（Villa Maravilla）；**同时在设计的利雅得新建别墅项目 7 个（2027-2029 交付）**：Maravilla 1,114㎡、Arte 1,100㎡、Casa de Luna 1,080㎡、Calmada 700㎡、Amable 534㎡、Encuentro 505㎡、Mar 330㎡——material specification 尚未锁定；2026 起扩张英国/欧洲/美国/非洲，公开表示「以全球采购网络引入中东与亚洲的独特材料与饰面」；地址 Warehouse #2, 203 Umm Suqeim St, Al Quoz Industrial 4；电话 +971 4 340 9566；info@eleinterior.design | 最高性价比动作：本周邮件+电话触达其材料/采购负责人，寄方所橡木浅-中暖色人字拼/拼花样板盒，直接切入 7 个 in-design 沙特别墅；Tier 2（决策人单线、项目批量） |
+| 6 | 地板/饰面经销商(迪拜 Al Quoz) | Covering Concepts LLC | https://linkedin.com/company/covering-concepts | 迪拜 Al Quoz 3（Warehouse 21, 10B St）专业地板+墙面+声学饰面商，服务建筑师/设计师/顾问/总包/开发商；产品线含 **engineered wood & parquet**、LVT、laminate、地毯、架空地板、户外木平台；**已代理 Ravaioli（意）timber decking**；强调从选材阶段介入 | 邮件触达采购，提案多层实木/拼花补其 engineered wood 高端段（其现有代理偏户外木平台，室内高端拼花未见欧系旗舰）；Tier 3 |
+| 7 | Fit-out承包商(迪拜) | Khansaheb Civil Engineering / Al Shirawi Interiors | https://uaeindustryinsider.com/guides/interior-fit-out-industry-uae-explained-2026 | Construction Innovation Awards 2026（10/29，迪拜）：**Khansaheb 获 Fit-Out Firm 年度奖**，Al Shirawi Interiors 高度表彰、其 Ratheesh Kumar 获 Fit-Out Leader；另 ALEC/ALEC Fitout 因 Qiddiya Aquarabia 获项目类表彰 | 补入「迪拜 fit-out 承包商清单」（有地板分包潜力但无自有地板线待查）；Tier 3 |
+| 8 | 建材展厅(迪拜，待核实) | Stable Building Materials Trading LLC | https://instagram.com/reel/DhBW8CVozF3 | Instagram 预告新展厅开业：建筑饰面、premium flooring、可持续材料、五金一体；设厨房/卫浴/客厅 mock-up 与产品专员现场选材 | 线索信息有限（无官网/联系方式），标记待核实，下批猎鹰确认经营范围与地址后再触达；Tier 3 |
+
+### 📊 市场情报（趋势参考）
+- **物流风险溢价（重要·影响报价）**: Reuters 12/17 报道 **The Line 与 The Mukaab 已暂停**（PIF 行长称无项目取消）；12/19 胡塞武装威胁沙特红海港口并要求船公司撤船，12/21 联军称 **Jazan 工业港码头遇袭**（损失未明）；**Maersk 自 2027-01-01 起远东→吉达旺季附加费 $800/20ft、$1,600/40-45ft**（12/16 公告）→ 对沙报价须把附加费/绕行时间写进成本模型，迪拜杰贝阿里中转/保税仓路径的相对优势上升。（ksaintelligence / Reuters / Maersk）
+- **沙特大盘（tendersarabia）**: 截至 2026 年中，五大官方 gigaproject 累计已授标 **$92bn**，其中 2026 上半年仅 **$4.5bn** → 采购已从「整体动员」转为「精准品类采购」；RSG 走 Register Your Interest 式资格漏斗（先登记能力，再由 RSG 决定推进），**不是开放投标表**——登记动作越早越好。
+- **GCC 地板盘（MarkWide 2026）**: 2026 年 **$6.8bn → 2035 年 $11.88bn（6.40% CAGR）**；SASO 防火分级与 VOC 限值持续过滤低端进口；阿布扎比中端住宅塔 **thin-engineered hardwood 正在抢 laminate 的 spec 份额**；UAE Al Sa'fat 绿建评分与沙特建筑规范热工条款向地板系统选型传导。
+- **中东 engineered hardwood（IndexBox 2026-2035）**: 年增 **4-6%**（十年累计 35-70%）；高端段 60-80% 依赖进口；本地能力集中在分销/规格/裁切/涂装/安装，不上游 → 工厂直供 + 本地库存的定位继续成立。
+- **商场租户精装（Cenomi）**: 12/10 Westfield Jeddah SPV 与 Riyad Bank 签 SAR 1.8bn（$480M）8.5 年 Murabaha，明确用于「剩余租户 fit-out」→ 吉达商场租户精装潮 = 零售/商业小批量拼花次级流量。
+
+### 🏆 竞品动态
+- 本周竞品处于年末静默期（无新系列/新签约发布）；仅社媒延续推流：**Listone Giordano** Natural Genius「Opera Aperta」（× studio Piet Boon，文艺复兴建筑立面转译技法）继续主推；**Foglie d'Oro** 12/17 官宣 Salone del Mobile.Milano 2027 后进入展前准备期。
+- **中端段价格锚点（补充）**: 美国 HUDSON OAK 11/18 推 Performance Collection（0.6mm 真橡木/胡桃木皮 + HDF 芯，宣称约为 3/4" 实木用材的 1/30，TSCA Title VI/CARB P2 认证）→ 与 Parador Originals、Kährs Life Authentic 同构：**大厂正在用「薄木皮+高密度芯+认证」占中端 spec**，方所多层实木厚耐磨层要主动把「3.6mm+ 耐磨层 vs 0.6mm 木皮」写进对比话术。
+- **渠道形态延续**: NGC「Space by NGC」（Al Quoz 5,400 sqft）、Lobo & Listone 新 Studio（Al Quoz 1, S01 St 20/22，12 月推 Gemme di Legno「木+石」三色+12 月上市优惠）持续锁死迪拜 Al Quoz 的设计师材料入口位。
+
+### 💡 洞察/启发
+- **2026 年最后一周三笔大单定调 2027 需求结构**：Expo 2030 SAR 2.4bn（12/28，永久建筑 + 2,300 套 Expo Village）+ THEE ERTH SAR 3.69bn（12/20）+ Damac 全年 AED 15.8bn（12/24）→ **利雅得公共/展馆建筑 + 迪拜/RAK 批量住宅**两条线同时释放 2027 精装需求，比 gigaproject 图标盘更实。建议 Q1 2027 前完成三家总包 supplier registration：**SBJV（Albawani+Six Construct）、TGCC Middle East、中国能建（Damac Riverside）**。
+- **红海物流风险从「听说」变成「成本项」**：Maersk 1/1 起的附加费 + 港口遇袭，意味着「迪拜保税仓现货」不再是加分项而是刚需。对沙特客户报价单须写明运费浮动条款与到港节奏，并把「同批次色号补货」和「分批交付」捆在一起报价。
+- **ELE Interior 是本周最值得打的一个电话**：单创始人决策 + 7 个 in-design 沙特新建别墅（2027-2029 交付）+ 公开说从亚洲采料 → 样板盒直达即可进入 2027 全年规格池，比打 10 个经销商 ROI 高。
+- **世界杯球场 ECI 模式提前了 spec 时点**：若 45,000 座球场走 design-and-build/ECI，地板在 2027-2028 就会被 lead designer/球场设计院写进规范，**比等总包中标早 2 年**。与体育场馆设计院（如 Populous/ME 本地院）建立样品库关系，是 2027 值得单独开一条小渠道。
+- **待办**：①「迪拜/利雅得 fit-out 承包商清单」新增 Interiors International Industries、Khansaheb、Al Shirawi Interiors；②新增 supplier registration 待办：SBJV（Albawani/Six Construct）、中国能建（Damac Riverside）、TGCC ME（12-28 已记）；③把 Maersk 远东→吉达附加费（$800/20ft、$1,600/40ft，2027-01-01 生效）写进报价成本模型；④关注 Expo pavilions 包件（6 Jan 2027 截标）与 Expo souqs/district cooling 采购进展。
