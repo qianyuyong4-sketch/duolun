@@ -212,3 +212,33 @@
 - **ELE Interior 是本周最值得打的一个电话**：单创始人决策 + 7 个 in-design 沙特新建别墅（2027-2029 交付）+ 公开说从亚洲采料 → 样板盒直达即可进入 2027 全年规格池，比打 10 个经销商 ROI 高。
 - **世界杯球场 ECI 模式提前了 spec 时点**：若 45,000 座球场走 design-and-build/ECI，地板在 2027-2028 就会被 lead designer/球场设计院写进规范，**比等总包中标早 2 年**。与体育场馆设计院（如 Populous/ME 本地院）建立样品库关系，是 2027 值得单独开一条小渠道。
 - **待办**：①「迪拜/利雅得 fit-out 承包商清单」新增 Interiors International Industries、Khansaheb、Al Shirawi Interiors；②新增 supplier registration 待办：SBJV（Albawani/Six Construct）、中国能建（Damac Riverside）、TGCC ME（12-28 已记）；③把 Maersk 远东→吉达附加费（$800/20ft、$1,600/40ft，2027-01-01 生效）写进报价成本模型；④关注 Expo pavilions 包件（6 Jan 2027 截标）与 Expo souqs/district cooling 采购进展。
+
+## [2026-12-30] 商业情报速报
+
+### 🔥 高价值线索（可直接跟进）
+| # | 类别 | 公司/项目名 | 链接 | 关键信息 | 行动建议 |
+|---|------|-------------|------|----------|----------|
+| 1 | 物流风险(红海·升级) | 胡塞要求全部沙特红海港口撤离（12/30 00:42） | https://jpost.com/middle-east/article-919755 | 胡塞「人道行动协调中心」发布通知要求**立即撤离沙特全部红海港口**，覆盖 7 港：吉达、阿卜杜拉国王港、延布商港、延布法赫德国王工业港、拉比格、吉赞、**NEOM 港**；为 12/19「威胁」之后的实质性升级，时间点正叠加 Maersk 1/1 起远东→吉达 PSS（$800/20ft、$1,600/40ft） | 立即做「沙特线应急预案」：询价改报 DDP 杰贝阿里/保税仓价 + 写入运费与战争险浮动条款；在跟的 4 个沙特 fit-out 单（ASAS/ALEC/Makkah/Roots）提前告知可转迪拜库存发货；Tier 1（成本/交期风险，非销售线索） |
+| 2 | 地产开发(利雅得) | King Salman Park · Package Four 文化区（Retal 主导） | https://taqra.press/retal-king-salman-park-development-agreement-riyadh | 12/26 签约、12/27 披露：Retal Urban Development 签 SAR 2.2bn（不含 VAT）总开发协议，整盘 SAR 3.2bn（含地价融资）；规划**600+ 住宅 + 140+ 酒店房 + 约 50,000㎡ A 级办公 + 零售/F&B**，位于 16 平方公里 King Salman Park 文化区（毗邻 Royal Arts Complex）；基金结构：KSP 公司 61.9% / Retal 17.0% / SAB Invest 21.1%；**下一步里程碑=设计与审批阶段（由分期款支付）** | 现在正是 spec 插入点（设计/审批阶段，尚未定材料）：通过 SAB Invest 基金侧或 Retal 设计管理部登记；锁定其建筑设计院（尚未公开）→ 一旦公开立刻寄样板盒；Tier 2（2027 住宅+酒店+办公复合盘） |
+| 3 | 地产/酒店(利雅得) | Taiba（Dur Hospitality）× Liwan Real Estate · Al Ared 混合用途 | https://ttnworldwide.com/ArticleTA/491884/taiba-investments-unit-to-develop-mixed-use-project-in-riyadh | 12/28 于利雅得 Crowne Plaza 签 MoU：Dur Hospitality 以 49,700㎡ 土地出资、Liwan 开发（现金至多占总投资 10%）；GFA >125,000㎡，含**别墅 + 住宅公寓 + 酒店公寓 + 商业**；MoU 有效期 90 天，基金期 5 年 | 极早期（MoU 阶段）管道，向 Dur Hospitality（Taiba 旗下酒店运营方）设计/采购部先登记，等设计标；Tier 3 |
+| 4 | 酒店(麦地那) | Knowledge Economic City · Islamic World District 一期（1,835 间酒店房） | https://english.mubasher.info/news/21595236/Knowledge-Economic-City-unveils-SAR-79m-management-contract | 12/28 披露：KEC 与 Sidrat 公司签 SAR 78.86M 开发管理合同（约占建安成本 SAR 876.17M 的 9%）；一期一组/二组地块 29,239㎡，**1,835 间酒店房（Grand Aston + Park Inn by Radisson）**；KEC 负责规划/设计/执行管理 | 麦地那朝觐住宿盘批量客房地板（Park Inn/Grand Aston 属中端品牌，价格敏感）→ 用 HDF/多层入门规格+批量交期方案；先接触 KEC 开发管理团队；Tier 3（批量盘） |
+| 5 | 设计工作室(迪拜 Al Quoz) | Anarchitect（Jonathan Ashmore） | https://builtcurrent.com/articles/anarchitect-opens-120-sq-m-dubai-studio-built-on-curated-calm | 12/2 报道：迪拜老牌精品建筑/室内事务所搬入 Al Quoz 120㎡ 新工作室，**中央「研究+材料库」pavilion**；作品含 Dubai Hills Villa、Blue Copper Loft、斯里兰卡 Harding Boutique Hotel（酒店+豪宅双属性） | 材料库新落成=入库窗口，邮件寄方所橡木浅-中暖拼花/人字拼样板盒+案例卡；Tier 3（小而精、酒店+住宅双线） |
+| 6 | 地板渠道(迪拜) | Metre Squared（商业地板分销商） | https://linkedin.com/company/metre-squared | 迪拜商业地板分销商，代理 **Shaw Contract、Bolon、Belgiqa、Havwood**、Berry Alloc、Amtico、Object Carpet；12 月公开表示「行业供货紧张，我们备有 SPC/LVT/engineered wood/地毯现货」（联系 clair@metresquared.com）；年内仍办 Design Mix 设计师沙龙（12/10 Motor City） | 其 engineered wood 高端位已被 Belgiqa（比）与 Havwood（爱）占位 → 记入「已锁独家渠道」黑名单区，不投入销售资源；但其「现货+交期」话术（见 #1 红海风险）可作为方所迪拜库存策略的对标；Tier 3 |
+| 7 | 基建(沙特·NEOM) | HUMAIN × DataVolt 奥克萨贡 $5B AI 数据中心 | https://conradar.ai/construction-projects/humain-datavolt-ai-data-center-campus-oxagon | 12/27 公布开工：Oxagon 360MW（首期 100MW，2028 投运），总规划 1.5GW，投资 $5B——数据中心主体为机电/结构，木地板仅在办公与接待区 | 仅作 NEOM「转产业/转运营」趋势佐证，不投入跟进；Tier 3 |
+
+### 📊 市场情报（趋势参考）
+- **红海物流（升级）**: 12/30 胡塞要求 7 个沙特红海港（含吉达、NEOM 港）撤离 + Maersk 1/1 起远东→吉达 PSS → 对沙报价的**船期不可控**已成常态。相对地：Jebel Ali 中转/保税仓 + 迪拜本地备货（经销商常备 8-12 周）的路径价值继续上升；沙特目的港若受扰，达曼（东岸）可作替代方案。
+- **需求结构继续「去 gigaproject 化」**: 近 48 小时新增 3 个非 gigaproject 盘（King Salman Park P4 SAR 2.2bn、Taiba/Liwan Al Ared、KEC 麦地那 1,835 房），均由基金/上市开发商/宗教城市开发公司主导——**2027 增量池=基金型开发商+私营酒店集团**，验证 12-24/12-29 判断。
+- **行业技术面（非我方赛道）**: Välinge 12 月收购 MeisterWerke 部分 WPC/SPC 与锁扣专利（fcnews），快装锁扣 IP 继续向专利池集中——提醒在跟标答疑时须把「多层实木厚耐磨层（3.6mm+）vs 薄木皮+锁扣/HDF」的结构差异写进投标技术响应，避免被同类比价。
+- **区域展会**: Surfex 2026（沙迦 12/8-10，精选型表面材料展，品类偏陶瓷/石板/SPC）已结束——该展不设实木拼花核心位，不作为 2027 参展/观众动员目标。
+
+### 🏆 竞品动态
+- 年末静默期延续：**Foglie d'Oro** 展前准备（Salone 2027 / BAU 2027）；**Listone Giordano** 社媒继续推 Opera Aperta（× Piet Boon）与 Trame（× Patrick Jouin）——无新发布。
+- **渠道占位（新增）**：迪拜 Metre Squared 的 engineered wood 线=Belgiqa + Havwood 双欧系品牌 → 迪拜商业地板分销段的欧系拼花货架基本清空（与 12-28 的 Lobo&Listone / Darkoob / Armada Casa / Floorworld 合并看）。
+- **IP 侧动向**：Välinge 收购 MeisterWerke 相关专利（12 月）→ 欧洲锁扣/SPC 阵营继续整合。
+
+### 💡 洞察/启发
+- **红海从「风险提示」变为「报价结构问题」**：这已是本周第二次升级。建议本周内落一份一页纸《沙特线交付应急预案》——三条路线（杰贝阿里保税仓→陆运；达曼港；吉赞/延布直挂）、两种贸易条款（DDP 迪拜 vs DAP 沙特）、一条条款模板（运费/战争险浮动），发给 ASAS、ALEC FITOUT、Roots（麦加）、Havelock One 等在手沙特联系人。这比再发一次报价更能建立专业形象。
+- **King Salman Park P4 是未来 30 天最值得追的 spec 入口**：SAR 3.2bn 复合盘、600 住宅+140 酒店房+50,000㎡ 办公，且公告明说下一阶段就是「设计+审批」——意味着**建筑设计院/室内设计院尚未落定、或刚落定**，这是样板入库成本最低的时点（比 fit-out 阶段早约 18 个月）。可借 SAB Invest（基金管理者）与 King Salman Park 公司两条线反查设计顾问。
+- **麦地那 KEC 1,835 房是「价格敏感但量大」的对冲盘**：Grand Aston / Park Inn 属中端定位，用多层入门规格 + 批量包装 + 朝觐季停产窗口排期做方案，可抵消高端品牌盘回款慢的问题；与 12-29 的 Damac 2027 批量住宅逻辑一致。
+- **待办**：①把 Metre Squared 加入「已锁独家渠道」区（Belgiqa/Havwood）；②新增跟踪项：King Salman Park Package 4 设计标（Retal / SAB Invest）、KEC Islamic World District 一期、Taiba-Dur/Liwan Al Ared；③把红海应急预案写进报价模板；④Anarchitect 材料库寄样板盒。
