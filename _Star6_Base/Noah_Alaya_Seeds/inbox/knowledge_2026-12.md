@@ -242,3 +242,36 @@
 - **King Salman Park P4 是未来 30 天最值得追的 spec 入口**：SAR 3.2bn 复合盘、600 住宅+140 酒店房+50,000㎡ 办公，且公告明说下一阶段就是「设计+审批」——意味着**建筑设计院/室内设计院尚未落定、或刚落定**，这是样板入库成本最低的时点（比 fit-out 阶段早约 18 个月）。可借 SAB Invest（基金管理者）与 King Salman Park 公司两条线反查设计顾问。
 - **麦地那 KEC 1,835 房是「价格敏感但量大」的对冲盘**：Grand Aston / Park Inn 属中端定位，用多层入门规格 + 批量包装 + 朝觐季停产窗口排期做方案，可抵消高端品牌盘回款慢的问题；与 12-29 的 Damac 2027 批量住宅逻辑一致。
 - **待办**：①把 Metre Squared 加入「已锁独家渠道」区（Belgiqa/Havwood）；②新增跟踪项：King Salman Park Package 4 设计标（Retal / SAB Invest）、KEC Islamic World District 一期、Taiba-Dur/Liwan Al Ared；③把红海应急预案写进报价模板；④Anarchitect 材料库寄样板盒。
+
+## [2026-12-31] 商业情报速报
+
+### 🔥 高价值线索（可直接跟进）
+| # | 类别 | 公司/项目名 | 链接 | 关键信息 | 行动建议 |
+|---|------|-------------|------|----------|----------|
+| 1 | 设计施工(迪拜) | Ritz Constructions（原 Ritz Interiors，2027 起更名） | https://zawya.com/en/press-release/companies-news/ritz-interiors-rebrands-as-ritz-constructions-reflecting-its-growth-into-a-full-design-and-build-studio-3343500 | 2021 年由 Ritika Angrish 创立，2027-01 起更名并升级为 design&build：设计+项目管理+土建+**bespoke joinery**+景观一体；JLT 设设计工作室、Dubai Investments Park 自有家具工厂；在管 Jumeirah Park 5,000 sqft 别墅全案 fit-out（2027-02 完工），含 material selection、采购、安装；项目集中在 Jumeirah Islands / The Meadows / Green Community / Jumeirah Park 等别墅社区 | 「有木作工厂、无地板产线」典型：邮件触达创始人 Ritika Angrish 或材料选型负责人，提案多层实木人字/拼花直供 + 可配合其 2027-02 交付节点；Tier 2（规模上升期、决策链短） |
+| 2 | 设计施工(迪拜) | Cherwell Interiors | https://instagram.com/cherwell_dubai | 迪拜住宅 fit-out 承包商，自有生产设施+展厅（showroom 需预约参观，12/29 仍发招募）；项目：Al Barari Silk Leaf Villa（fluted 木饰面、teak 入户门嵌金属）、Jumeirah Park 全屋翻新（与 @mwm_studio_dubai 设计方配合）；公开物料清单明确含「elegant wood flooring + bespoke doors + wardrobes + 嵌入式柜体」；联系方式：+971 4 821 3555 / sales@cherwell.me | 邮件 sales@cherwell.me 附样板盒+案例卡，定位地板为「其外购品类中唯一大宗面层」；话术锚 Villa 级定制拼花（浅-中暖橡木）；Tier 2 |
+| 3 | 设计施工(迪拜) | Vida Wolf Interiors | https://instagram.com/vida.wolf.interior | 迪拜别墅全案翻新（Arabian Ranches / Jumeirah Park，12/3、12/7 案例）：设计+审批+土建+MEP+joinery 一价全包；**地板明确外包给 @stroma_flooring**（11/18 帖子标注 Flooring by @stroma_flooring）——实证「翻新工作室不养地板线、按项目外派地板商」 | 地板供应链可替换位：邮件+IG 触达（vidawolf.ae），提案成为其地板供应商之一（样品册+按批次补货）；Tier 3 |
+| 4 | 设计施工(阿布扎比/利雅得) | Citicore Interior Design（Soula Hashwa） | https://instagram.com/citicore.interiordesign | 阿布扎比 + 利雅得 + 的黎波里，turnkey interior design & fit-out + bespoke manufacturing；12/9 发布 Palm Jumeirah Signature Villa（石材立面+定制木作）、12/7 交付案例含「stone and timber finishes、悬浮楼梯」、12/2 沙特大理石浴室项目 | 沙特+UAE 双落点，寄样板盒到利雅得/阿布扎比办公室；Tier 3 |
+| 5 | 酒店(麦地那·进度更新) | KEC Islamic World District 一期（1,835 房，补充 12-30 条目） | https://ttnworldwide.com/ArticleTA/492064/kec-in-deal-to-develop-$419m-hotel-clusters-in-madinah | 12/30 追加披露：两酒店集群总投资 **SAR1.54bn（$419.2M）**，1,057-key Grand Aston + 778-key Park Inn by Radisson，总建面 143,790㎡；KEC 做开发管理（管理费 SAR78.86M），子公司 Algharraa 以 SAR263.15M 售地；**土建已完工约 70%，既有合同合计 SAR150M（12 月披露）→ 精装/客房 FF&E 采购窗口正在开启**（不是 2028 才有动作） | 升级为 Tier 2：立即触达 KEC 开发管理团队 + Sidrat 基金方，按「中端品牌（Park Inn/Grand Aston）+ 批量 1,835 房」报多层实木入门规格+批量交期+朝觐季停产窗口排期 |
+| 6 | 酒店改造(迪拜·已完成) | Creekside Hotel Dubai → MGallery by Accor（UHM） | https://mid-east.info/united-hospitality-management-concludes-renovation-project-of-creekside-hotel-dubai | United Hospitality Management 主导 292 间房+7 个餐饮+spa+公区全面翻新，**9 个月完成**，2027-01 以 MGallery Collection by Accor 重新开业——「9 个月换牌翻新」的节奏基准 | 参考案例/节奏基准：说明酒店品牌换牌（reflag）是 2027 翻新地板需求的新入口；把 UHM 记为酒店资产管理方联系人（Tier 3 情报） |
+| 7 | 基建(麦加·住宅区) | Ladun · Al Radwan Plan 基建（Nasser Saad Al Saedi 中标） | https://saudigulfprojects.com/2026/12/ladun-nasser-saad-al-saedi-9-2-million-al-radwan-makkah-infrastructure-contract | 12/29 签约 SAR34.47M（$9.2M）、工期 12 个月：Al Sharai 区 278,521㎡ 地块水/污/雨/路/电/通信/景观；土地业主 Al Rajhi Ekhwan Group；Ladun 为开发商并已上调总开发成本至 SAR38.6M | 住宅批量用地开发（麦加）→ 土建后 2027-2028 出现批量住宅精装；记 Ladun 为住宅型开发商（非高端），Tier 3 |
+| 8 | 地产开发(利雅得·小体量) | Banan Real Estate · Al-Qairawan 综合体（Afaq Artal Fifth / Artal 基金五） | https://saudigulfprojects.com/2026/12/banan-real-estate-20-4-million-al-qairawan-mixed-use-project-riyadh-artal-fund-five | 12/24 签 SAR76.47M（$20.4M）、24 个月：7,425㎡ 地、约 18,750㎡ 建面，含**体育俱乐部+办公+住宅层**；Banan 任开发管理；许可下发即开工 | 基金管理型小盘（Artal 基金链）→ 体育/会所类公区是地板次级流量池；Tier 3 |
+
+### 📊 市场情报（趋势参考）
+- **UAE 拼花结构性数据（IndexBox 2026）**: UAE 组装拼花板 **80-90% 进口**（欧洲德/奥/意/北欧供 premium、中国与东南亚供量）；**住宅占消费 55-65%**、商业+酒店 25-35%；工程/多层拼花已占 premium 段 **30-40%** 销量；2026-2035 量增 **5-7% CAGR（累计 60-90%）**——但 LVT/laminate 在中端持续替代，项目节奏可使年度需求波动 10-15%。
+- **原料端（IndexBox/世行）**: 11 月木材价格指数 **81.2**（环比 -0.4%）——确认 12-28 结论：2027H1 报价窗口偏有利，多层板（HS 441875）需求端看建筑活动与融资成本，不看原料。
+- **酒店资产「换牌驱动翻新」成新流量**: Creekside→MGallery（292 房，9 个月）；ALEC FITOUT 经营中之酒店分阶段改造成为 2026 主业务（Zabeel Saray 373 房 + Wynn Al Marjan + Amaala）——**2027 的地板需求有一块来自 reflag/翻新而非新建**，对「分批交付+色号匹配」能力要求高于新建。
+- **展会节点**: Foglie d'Oro **BAU Munich 2027-01-11~15** 开场（官网已挂）；Expo 2030 pavilions 包件 **6 Jan 2027 截标**；RGA Road 40（12 Jan）；Al-Narjis PPP（3 Feb）。
+
+### 🏆 竞品动态
+- **Foglie d'Oro**: 官宣与 **Eurolegno（加拿大安大略）** 建立「延续+新增」合作，即将开 flagship store（社媒帖，未标注日期）→ 北美经销网络从迈阿密/High Point 扩到加拿大；另 BAU Munich 2027-01-11~15 展位已定。
+- **Arca The Woodshop（含 Foglie d'Oro Collection）**: 「A Room Within」装置在 Arca Wynwood 展至 **2027-01-08**（Nicolas Schuybroek × Belgiqa × Delta Light）——12-18 launch 的延续期，跨年仍在消耗设计师注意力。
+- **Listone Giordano × BUILT（迈阿密）**: Assisi 系列（Sofio 联名）持续占北美 design week 叙事（12/1-6 Built Miami Design Week 收录），年末无新增。
+- **迪拜本地地板代理盘点（补充）**: DST（dstw.ae，Dubai Hills 别墅 Garbelotto 橡木人字拼 + wax 效果）、Huijin（herringbone **rigid core SPC** 1,450㎡ Palm Jumeirah/Al Baraha 别墅）、Valore Legno（100% 意产、Dubai 设有团队）、NOVA Select（UAE 独家代理模式）、Maarazzi（瓷砖+地毯，无实木拼花）→ 迪拜「地板商」里高端实木拼花被 Garbelotto/意品牌占位，而 **SPC 系正借 herringbone 形态抢同一批别墅客户**（Huijin 的 1,450㎡ 案例即为例），须在话术里区分「SPC 人字拼 vs 多层实木人字拼」。
+
+### 💡 洞察/启发
+- **年终收口判据：2026 全年中东线索的主线已经收敛为「有木作无地板」的 fit-out / design&build 工作室群**。今天新增 4 家（Ritz Constructions、Cherwell、Vida Wolf、Citicore）+ 昨天 Anarchitect、前天 Claire Dominics Buro、12-25 Casa Vogue——名单已足以支撑 2027 Q1 第一批定向寄样板盒。建议 1 月上旬前把「迪拜/利雅得 fit-out 工作室清单」按「① 有木作工厂 ② 地板外包（如 Vida Wolf×@stroma_flooring）③ 在建别墅数」三列打标后固化。
+- **Vida Wolf 的案例是本周最硬的机制证据**：别墅翻新工作室把地板整包交给第三方地板商（@stroma_flooring），说明地板在 fit-out 交付链里是「可替换的外包项」——方所要做的不是说服设计师换审美，而是成为它们地板名下的可报价供方（样板+按批补货+色号保障三件套）。
+- **KEC 麦地那 1,835 房 70% 已建成的信息把 12-30 的 Tier 3 升成当季可打单**：中端品牌批量盘 + 精装期刚开 = 用入门多层规格做量的机会，且可与 Damac（2027 批量住宅）同批次安排产能。
+- **2027 开局三件事（元旦后第一周）**：① **6 Jan** Expo pavilions 截标与 SBJV 供应商登记收口；② **11-15 Jan** BAU Munich（竞品主场，我们不在场须以样板盒+邮件在同一周"隔空出现"）；③ 把「沙特线交付应急预案」（红海 12-30 撤离通知 + Maersk 1/1 PSS）发到 ASAS/ALEC/Roots/Havelock/Claire Dominics 五个在手联系人的邮箱。
+- **待办**：① fit-out 清单新增 Ritz Constructions、Cherwell Interiors、Vida Wolf、Citicore（+ 记 @stroma_flooring 为迪拜地板分包参考）；②「已锁独家渠道」区补 DST（Garbelotto）；③ 跟踪 KEC 酒店集群精装包释放；④ UHM 记为 hotel asset manager 联系人；⑤ 元旦后第一周按上面「三件事」排期。
