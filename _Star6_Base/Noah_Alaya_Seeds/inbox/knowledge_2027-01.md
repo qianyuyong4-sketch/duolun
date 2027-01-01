@@ -35,3 +35,40 @@
 - **Kindred Timber 的出现说明「欧洲 mill 直供迪拜项目」已有现成玩家**：其打包方式（按层打包、随货备用板、门窗楼梯同色）比我方现有报价单更贴 fit-out 承包商的语言。1 月内应产出《方所直供承诺页》对标（按层打包 / 同批色号 / 备用板 3% / 门梯踢脚同色 / 4 周补货），并把它做成给承包商的一页 PDF。
 - **BAU 2027 同期「隔空出现」动作可量化**：1/11–15 提交板与 ter Hürne / Bassano / Decospan 同场；我方不在场 → 定在同周向 40 家迪拜/利雅得 design&build 工作室发「新品 + 样品册 + 2027 价格表」邮件，主题直接引 BAU 2027 趋势词（雕刻表面 / 对角鱼骨 / 墙地一体）。
 - **待办（元旦后第一周）**：① 名单打标 + 第一批样板盒（Muse、USBC、Cherwell、Ritz、Vida Wolf）；② 写《方所直供承诺页》对标 Kindred Timber；③ 1/6 Expo pavilions 截标 + SBJV 供应商登记收口；④ 1/11–15 BAU 同周邮件波次；⑤ 把「红海二期暂停风险」写进 2027 出货预测与客户交付承诺措辞（不承诺红海片区交期）。
+
+## [2027-01-02] 商业情报速报
+
+### 🔥 高价值线索（可直接跟进）
+| # | 类别 | 公司/项目名 | 链接 | 关键信息 | 行动建议 |
+|---|------|-------------|------|----------|----------|
+| 1 | 主承包商(迪拜) | Ginco General Contracting | https://dubaieye1038.com/news/business/nakheel-awards-aed-1-4-billion-palm-jebel-ali-villa-contract | Nakheel 授出 **AED 1.4bn** 合同：Palm Jebel Ali 四条 frond 上 **176 栋别墅**（128 Beach Villas + 48 Coral Villas），**Ginco 范围含 interior fit-out**，工期 24 个月 | 总包级入口：找其 fit-out/采购口，用「标准别墅户型地板包（含人字/鱼骨标准铺法）」投标；**Tier 1**（1 月内触达） |
+| 2 | 设计施工(迪拜 JLT) | Ritz Constructions（原 Ritz Interiors） | https://zawya.com/en/press-release/companies-news/ritz-interiors-rebrands-as-ritz-constructions-reflecting-its-growth-into-a-full-design-and-build-studio-3343500 | **2027 起更名 Ritz Constructions**，升级为 design&build（设计+项目管理+报批+土建+定制木作+景观一体）；创始人 **Ritika Angrish**；JLT 工作室 + **Dubai Investments Park 自有家具工厂**；累计 200+ 住宅、1M+ sqft；在建 Jumeirah Park 5,000 sqft 别墅全翻新（2026-09 开工，2027-02 完工）；2024/2025 Dubai Top 50 Design Homes 决选 | 已入池（Ritz）→ **今日确认其升级为总包，采购范围扩大**：提案从「供地板」改为「整栋翻新地板包 + 定制木作同色门梯踢脚」，样板盒优先级维持第一梯队 |
+| 3 | 地板施工(迪拜) | Kat Black Design Studio | https://katblackuae.com/parquet-flooring-dubai | 迪拜专做高端住宅 **herringbone/chevron** supply+install，自述主战场为 **Dubai Hills Estate / Palm Jumeirah / Emirates Hills**；主导 setting-out 轴线为设计决策；公开每㎡价格区间 | 竞品兼潜在渠道：其货源多为本地库存转售 → 用「欧产厚耐磨层直供 + 按图定制」切入，先做其上游；**Tier 2** |
+| 4 | 设计施工(迪拜) | Salam（salamuae.ae） | https://salamuae.ae/projects/palm-jumeirah-signature-villa | Palm Jumeirah **Frond N 12,500 sqft 海滨别墅 16 周 turnkey**（拆承重墙、Calacatta 大理石、青铜木作、无边泳池），Nakheel/DCD 审批齐全；另做 DIFC ICD Brookfield 18,500 sqft Cat-B | UHNW 别墅 turnkey 商：地板为其分包品类 → 提案「双源拼花 + 与 16 周工期同步的 4 周补货」；**Tier 2** |
+| 5 | 地板施工(迪拜+沙迦) | Maria Interiors | https://mariainterior.com/dubai/parquet-flooring | 迪拜 Meydan/Nad Al Sheba 办公室 + **沙迦 Industrial Area 17 工厂**；测量/送样/找平/铺装/打磨/踢脚全包；产品线含 parquet + **SPC/laminate** | 有工厂有安装队但 SPC 占比高：话术先切「实木拼花 vs SPC」，供欧产多层实木；**Tier 3** |
+| 6 | 地板施工(迪拜/沙迦) | Vision Three Technical Services | https://visionthree.ae/parquet-flooring-dubai | 页面 2026-12-02 更新；herringbone/chevron + basket weave + **Versailles 拼花**；自有安装队 + 工艺保修，覆盖别墅/公寓/办公 | 小体量项目型客户，按季度培育；**Tier 3** |
+| 7 | 地板施工(沙迦) | Floorcrafts（floorcrafts.ae） | https://floorcrafts.ae/services/parquet-flooring | 沙迦 Industrial Area 2 基地，迪拜+沙迦别墅/公寓/精品商业 real-wood 拼花，按区列出服务社区（Dubai Hills、Arabian Ranches、Al Barari 等） | 同上，Tier 3；可作为沙迦安装伙伴备选 |
+| 8 | 竞品渠道(对标) | DST Interiors（dst.ae） | https://dst.ae/dubai-hills-project | 迪拜 Hills 别墅案例：供并安装**意大利 Garbelotto** 橡木拼花（六房 herringbone，蜡面+清漆），强调加急工期交付 | 意品牌在迪拜本地落点的样本 → 记录其工期承诺与客户画像，作为方所直供报价对照组；**Tier 3 对标非客户** |
+| 9 | 设计施工(迪拜) | Antonovich Group | https://antonovich-design.ae/kempinski-villa-palm-jumeirah-renovation.html | Palm Jumeirah Kempinski 别墅全翻新（定制家具、玻璃电梯、石梯、影院/SPA）；官网公开「**premium renovation 起价 USD 2,000/㎡**」 | 价格带最高的翻新商之一，石材为主 → 拼花定位其「非石材房间」替代方案；**Tier 3** |
+
+### 📊 市场情报（趋势参考）
+- **Diriyah 进入「finishing 采购窗」**: Diriyah 累计授标已破 **SAR120bn**；Diriyah Square 再授 **SAR2.729bn**（MAN&MAG JV SAR1.324bn：3 酒店+2 住宅；**Urbacon Saudi SAR1.406bn：3 酒店+1 住宅，约 110,000㎡，范围含 MEP + finishing，2026-12-18 追加）**，合计 **5 家奢华酒店 413 房 + 34 套品牌公寓** → 室内 finish 采购集中在 2027 全年。
+- **Expo 2030 展馆 1/6 截标（就在本周）**: Adaptation & Innovation Pavilion（Technology District，≥12,710㎡，双层地下室+天桥，LEED Gold）与 Culture of Wisdom Pavilion（Humanity District，≥12,293㎡）design-and-build 主合同 **1/6/2027 截标**；Convention Centre（2 展厅 7,280㎡）预计 2026 年底定标、**2027-01 起施工 29 个月** → **1 月第二周起，投标方名单 = fit-out 分包商短名单形成期**，是「谁中标谁就是我客户」的最佳介入点。
+- **Qiddiya District Zero 落地**: 约 **USD 1bn** 基础设施合同（12 月，Al-Ayuni 领跑）→ District Zero 进入建设期；Riyadh 地铁红线延伸至 Diriyah 的 **USD 2.75bn**（Webuild 联合体，2026-01 授标）已动工（5 站中 2 站开工）。**沙特 Landbridge 1,500km**（Jeddah–Dammam，Tysa 首席设计）→ 长期物流/交期利好（达曼港分流 Jebel Ali）。
+- **2027 沙特酒店开业潮（供给端窗口）**: 1/1 **The Red Palace**（PIF Boutique Group，70 房，Aedas 修复 + Tristan Auer 室内）已开门；2027 年内 Diriyah 将开 **Rosewood / Raffles / Capella / Corinthia / Ritz-Carlton Diriyah（195 房 + 34 套 + 59 公寓）**；Wadi Safar **Oberoi Sukoonvilas 2027Q1（60 独栋 villa + 10 品牌住宅）**、Aman/Six Senses/The Chedi；KAFD：W Riyadh、Regent Riyadh KAFD（250 房）、InterContinental Riyadh KAFD（400 房）；Jeddah：Regent Corniche、Four Seasons、SO/ Jeddah → **主体硬装已定，但 villa/品牌住宅部分仍处 late-stage，地板 spec 尚可进入**。
+- **结构数据（Mordor 2027–2032）**: **MEA 增速最快（3.61% CAGR）**，但为本区最小盘 → 订单节奏由项目时点决定；**工程木占 2027 全球产值 77.35%**；VDP：德国 2026 1–9 月多层拼花销量 **+4.4% 至 350 万㎡**（工程木在欧洲仍在扩容）。
+- **UAE 价值链（IndexBox 2026）**: 供应 **80–90% 进口**；工程/多层占 premium 量 **30–40%**；本土仅做切割/封边/定制表面 → **本地加工商是可被工厂直供替换的中间层**，这是我方直供模型的结构性依据。
+
+### 🏆 竞品动态
+- **Foglie d'Oro**: 官网确认 **BAU 2027（1/11–15）** 展出 **signature design module + 3D boiserie 系列**；**Salone del Mobile.Milano 2027（4/13–18）** 已排期 → 双线：建材展卖「系统」，设计周卖「叙事」。
+- **BAU 2027 地板馆完整名单（fussboden.tech，约 61 家 flooring 展商）**: **ter Hürne A6.502**、**Bassano A5.504**、Decospan A6.314、Haro A5.310、Scheucher A6.510、Stanley Floors A6.508、Barlinek A6.302、Classen A6.103、Lamett A6.129、Project Floors A6.321、Republic Floor A6.528、Swiss Krono（A5 楼上 A510–512 会议室）、Moso A5.418（竹）、Kaindl/Kronospan/Egger 在 B5 馆、Tarkett A6.303；**A5/A6 两馆约 33+34 家（其中 28 与 21 家标 Floor Finishes）**。
+- **ter Hürne**: **2/1 起全面换代** Dureco Floor / Ikō Premium Laminate / Laminate Friends，新增 **SilentPlus（内置软木隔音 + AC6）**，并推 **"Made to Match"（同一花色多种铺法）** → 铺法多样性被头部当卖点，与 12-31 判断一致。
+- **Listone Giordano**: ① 热那亚 **Arena Listone Giordano Genova**（与 Fidra 合作，Fidra 成热那亚省 LG + Italiana Parquet 独家代理）→ 意品牌走「设计展厅 + 区域独家代理」下沉；② Natural Genius 线累计：**Trame（Patrick Jouin，单线雕刻）**、**Supernova（Studio Oliosopatras，形与光）**、**Graphit（与 Alisea 合作，回收工业石墨，Slide 系列）** → 叙事=可持续 + 材料创新；③ EquipHotel Paris 2026 用 6 位设计师（Lissoni / Piet Boon / De Lucchi / Lago / Jouin / Olioso）铺位做 hospitality 渠道。
+- **Bassano Parquet**: 推美式橡木饰面、**Taj Mahal Jaipur 图案**、新数字样本册，BAU A5.504。
+
+### 💡 洞察/启发
+- **本周唯一的时间窗口是 1/6 Expo 展馆截标**：两个展馆 + Convention Centre 的 design-and-build 承包商名单会在 1 月第一周成形，而**他们中标后 2–4 周内出 finish schedule**。建议 1/6–1/9 先拿到投标方名单（MEED/tenderleads 线索），1/9 前给其中 10–15 家 design&build 发「展馆级拼花 + 快交期 + LEED 认证文件」三件套。
+- **今日 9 条线索里 4 条是“迪拜本地拼花安装商”（Kat Black / Vision Three / Floorcrafts / Maria）**：它们彼此打价格战、货源多为本地库存转售 → **我方对它们的正确身份是“上游供货 + 培训方”，不是直销客户**；把这 4 家做成一页《迪拜安装商供货条件表》（批发价、4 周补货、安装培训），比逐个谈直销更省力。
+- **Ritz 升级为总包是昨日判断的第一次外部验证**（设计工作室 → design&build → 采购扩大）；同理 **Muse 110 人自有木作**、**USBC villa 专线**都在走同一路线 → **建议 1 月内产出《迪拜 design&build 工作室采购层地图》**：谁在 2027 转总包、谁有木作工厂、谁的 villa 在建数多。
+- **Diriyah 的 5 家酒店（Urbacon / MAN-MAG JV）+ Expo 展馆 = 2027 沙特两个最确定的“非住宅”拼花入口**；配合昨日「红海二期暂停」判断，2027 中东版图可正式收敛为：**① Expo 2030 展馆链 ② Diriyah/Qiddiya 酒店链 ③ 迪拜别墅翻新链（Ritz/Muse/USBC/Halo/Kat Black/Salam）**三条主线。
+- **待办（1/6 前）**：① Expo 展馆投标方名单（design&build）→ 1/9 前 10–15 家邮件；② Ginco（Palm Jebel Ali 176 villa）采购口 + Urbacon/MAN-MAG 采购口；③ BAU 同周（1/11–15）对标 ter Hürne "Made to Match"/Foglie d'Oro boiserie 的邮件波次；④《迪拜安装商供货条件表》+《design&build 采购层地图》两份一页纸；⑤ 把 Kat Black 公开报价贴出来做我方价格带对照（对照 12-31 的 45–90 USD/㎡ 锚点）。
